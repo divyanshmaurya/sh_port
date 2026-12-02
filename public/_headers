@@ -1,0 +1,9 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Content-Security-Policy: default-src 'self'; img-src 'self'; style-src 'sha256-I0Ezhyw/D7evOmnK72qSG22+XEPvq8edckfTcUn532g='; script-src 'sha256-xI1o7xu/crTRi8DbQBghI7MJE+sy5BGNAhEkE5oMo+4=' 'sha256-NLQKke5LnAnMzEnj5fxjmok9YJl5rmbgshGKdQWjr7A='; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+
+/images/*
+  Cache-Control: public, max-age=31536000, immutable

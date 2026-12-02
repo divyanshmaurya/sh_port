@@ -1,0 +1,15 @@
+{
+  "name": "sheshansh-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal website of Sheshansh Maurya (sheshanshmaurya.com). Static output in public/.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs",
+    "images": "bash scripts/images.sh && node scripts/build.mjs",
+    "placeholders": "python3 scripts/make-placeholders.py"
+  },
+  "engines": { "node": ">=18" }
+}

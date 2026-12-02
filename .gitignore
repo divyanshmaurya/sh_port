@@ -1,0 +1,13 @@
+# Private originals — never commit, never copy into public/
+assets/private/
+
+# Raw generated image drops (the optimized copies in public/images are committed)
+assets/generated/*.png
+assets/generated/*.jpg
+assets/generated/*.jpeg
+assets/generated/*.webp
+
+node_modules/
+.lighthouse/
+.DS_Store
+*.log

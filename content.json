@@ -1,0 +1,182 @@
+{
+  "_readme": "All site text lives here. Edit, then run `npm run build`. Values starting with TODO_ are placeholders that must be filled before launch (see README > Before launch).",
+
+  "site": {
+    "url": "https://sheshanshmaurya.com",
+    "lang": "en",
+    "locale": "en_IN",
+    "title": "Sheshansh Maurya — Associate Software Engineer · AI + IoT",
+    "description": "Sheshansh Maurya, Associate Software Engineer at Deep AI Minds and co-inventor of a published Indian patent application for an AI-driven IoT system.",
+    "themeToggleLabel": "Toggle dark mode",
+    "skipLink": "Skip to content"
+  },
+
+  "person": {
+    "name": "Sheshansh Maurya",
+    "initials": "SM",
+    "role": "Associate Software Engineer · AI + IoT",
+    "jobTitle": "Associate Software Engineer",
+    "location": "Kota, India",
+    "addressLocality": "Kota",
+    "addressCountry": "IN",
+    "email": "sheshanshmaurya1@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/sheshansh-maurya/",
+    "github": "",
+    "affiliation": { "name": "Deep AI Minds", "url": "https://deepaiminds.com" },
+    "alumniOf": "Manipal University Jaipur",
+    "photoAlt": "Portrait of Sheshansh Maurya"
+  },
+
+  "nav": [
+    { "id": "about", "label": "About" },
+    { "id": "patent", "label": "Patent" },
+    { "id": "experience", "label": "Experience" },
+    { "id": "projects", "label": "Projects" },
+    { "id": "skills", "label": "Skills" },
+    { "id": "achievements", "label": "Achievements" }
+  ],
+
+  "hero": {
+    "buttons": {
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "resume": "Resume (PDF)",
+      "github": "GitHub"
+    },
+    "resumeHref": "/docs/Resume_Sheshansh_Maurya.pdf"
+  },
+
+  "about": {
+    "heading": "About",
+    "paragraphs": [
+      "Associate Software Engineer at Deep AI Minds and B.Tech (Data Science and Engineering) graduate, co-inventor of a published Indian patent application for an AI-driven IoT system that monitors electricity and water at the appliance level and runs its anomaly detection offline on the edge.",
+      "Ships production software (Python/FastAPI, an LLM-backed RAG assistant, OAuth 2.0, REST APIs behind nginx) and builds ML models for sensor data and text. Looking to pursue higher studies through a Master's in Computer Science, focusing on the intersection of AI and IoT: edge-level machine learning and multimodal sensor analytics."
+    ],
+    "educationHeading": "Education",
+    "education": [
+      {
+        "school": "Manipal University Jaipur",
+        "place": "Jaipur, India",
+        "degree": "Bachelor of Technology, Data Science and Engineering",
+        "dates": "2022–2026",
+        "courseworkLabel": "Relevant coursework",
+        "coursework": ["Data Structures & Algorithms", "Operating Systems", "DBMS", "Machine Learning", "Deep Learning", "AI", "Parallel Programming"]
+      }
+    ]
+  },
+
+  "patent": {
+    "heading": "Patent",
+    "badge": "Published patent application",
+    "title": "A Dual-Modality IoT System for Real-Time Electricity and Water Monitoring with AI-Driven Conservation and Behavioral Feedback",
+    "meta": [
+      "Indian Patent Application No. 202511133374 A",
+      "Co-inventor",
+      "Applicant: Manipal University Jaipur",
+      "Filed 30 December 2025",
+      "Published 6 February 2026 (The Patent Office Journal No. 06/2026)"
+    ],
+    "bullets": [
+      "Co-invented an appliance-level IoT system that monitors electricity and water in real time: current, voltage and temperature sensors (ACS712 / SCT-013, ZMPT101B, DS18B20) on appliances and flow, level and leakage sensors (YF-S201, HC-SR04) on water lines, reporting wirelessly to an ESP32 / ESP8266 node; outlined the microcontroller data-collection flow.",
+      "Designed the dual-modality AI engine that correlates the two streams on an ESP32 / Raspberry Pi edge unit to flag anomalies such as leaks and water running while an appliance is idle, with an offline-capable AI layer that keeps detection, predictive maintenance and conservation actions running without internet.",
+      "Built the \"Project Split Bill\" interactive dashboard (HTML prototype) linked to appliances: per-appliance contribution, total energy and water, estimated bill, before-vs-after comparison and anomaly simulation, with behavioral nudges and eco-score tracking.",
+      "Specified a retrofittable, low-cost bill of materials (about INR 1,800 per pilot household, INR 1,000–1,200 at volume) with optional relay-based appliance control and smart-meter integration over Modbus/RS485.",
+      "Team placed in the top 20 of 200+ teams at the Manipal University Jaipur Ideathon and received a Pre-Incubation Letter from the university for this project."
+    ],
+    "diagram": {
+      "title": "System diagram",
+      "description": "Electricity sensors and water sensors report wirelessly to an ESP32 / ESP8266 node, which feeds an edge AI unit on ESP32 / Raspberry Pi that correlates both streams and flags anomalies offline, which feeds the Project Split Bill dashboard.",
+      "wirelessLabel": "wireless",
+      "sensorsElectricity": { "title": "Electricity sensors", "lines": ["Current, voltage, temperature", "ACS712 / SCT-013,", "ZMPT101B, DS18B20"] },
+      "sensorsWater": { "title": "Water sensors", "lines": ["Flow, level, leakage", "YF-S201, HC-SR04"] },
+      "node": { "title": "ESP32 / ESP8266", "lines": ["Microcontroller node", "data collection"] },
+      "edge": { "title": "Edge AI", "lines": ["ESP32 / Raspberry Pi", "dual-modality anomaly", "detection, offline-capable"] },
+      "dashboard": { "title": "Dashboard", "lines": ["Project Split Bill", "per-appliance usage,", "estimated bill, nudges"] }
+    },
+    "links": {
+      "publicationLabel": "Publication record (Patent Office Journal No. 06/2026, PDF)",
+      "publicationHref": "/docs/Patent_Publication_202511133374.pdf",
+      "ipIndiaLabel": "View on IP India",
+      "ipIndiaHref": "TODO_IP_INDIA_URL",
+      "pendingSuffix": "link coming soon"
+    },
+    "heroImageAlt": "Abstract illustration of a network of connected sensor nodes"
+  },
+
+  "experience": {
+    "heading": "Experience",
+    "items": [
+      {
+        "org": "Deep AI Minds",
+        "orgUrl": "https://deepaiminds.com",
+        "orgUrlLabel": "deepaiminds.com",
+        "place": "Kota, India",
+        "role": "Associate Software Engineer",
+        "dates": "June 2026–Present",
+        "bullets": [
+          "Built and shipped a production AI/ML learning platform in Python, FastAPI, Jinja2, Bootstrap 5 and vanilla JavaScript: courses, bundles and learning paths across 40+ routes, plus a learner dashboard with progress, quizzes, challenges and certificates.",
+          "Developed a conversational site assistant with dialogue history that routes learners to lessons, pricing and the Research Lab, integrating an LLM API with retrieval over the course catalog (RAG), intent routing and XSS-safe Markdown rendering.",
+          "Implemented Google OAuth 2.0 / OIDC sign-in with server-side sessions and post-login redirects, and designed JSON REST endpoints (enquiry, newsletter, assistant, diagnostics) with request-ID tracing.",
+          "Curated a Research Lab mapping landmark papers to the labs, training stacks and vector databases behind them, and authored 6+ technical posts on RAG evaluation, transformers in production and reading deep-learning papers."
+        ],
+        "postsHeading": "Selected posts",
+        "posts": []
+      }
+    ]
+  },
+
+  "projects": {
+    "heading": "Projects",
+    "items": [
+      {
+        "title": "Content-Based Instant Music Recommendation System",
+        "context": "Industrial Training, DS4170",
+        "dates": "February 2025–May 2025",
+        "image": "music-wave",
+        "imageAlt": "Abstract illustration of layered audio waveforms",
+        "bullets": [
+          "Built a content-based recommender on the Spotify Million Song Dataset (57,650 tracks, 10,000-song working sample) that suggests songs from lyrics and metadata alone, sidestepping the cold-start problem of collaborative filtering.",
+          "Implemented the NLP pipeline with NLTK and scikit-learn: cleaning, lowercasing, tokenization and stopword removal, followed by TF-IDF vectorization (5,000 features) and a precomputed cosine-similarity matrix that returns top-N matches instantly.",
+          "Validated outputs by inspecting similarity scores and recommendation lists, and scoped next steps: hybrid collaborative filtering, BERT-based mood detection and a Spotify-API web front end."
+        ]
+      }
+    ]
+  },
+
+  "skills": {
+    "heading": "Skills",
+    "groups": [
+      { "name": "AI & IoT", "items": ["edge-level ML", "multimodal sensor analytics", "anomaly detection", "ESP32 / ESP8266", "Raspberry Pi", "flow and current sensors"] },
+      { "name": "AI/ML", "items": ["scikit-learn", "NLTK", "pandas", "NumPy", "TF-IDF", "cosine similarity", "LLM APIs", "Retrieval-Augmented Generation (RAG)"] },
+      { "name": "Languages & Databases", "items": ["Python", "C/C++", "JavaScript", "SQL", "HTML", "CSS", "MySQL", "MongoDB"] },
+      { "name": "Web & Backend", "items": ["FastAPI", "Jinja2", "REST/JSON APIs", "Google OAuth 2.0 / OIDC", "Bootstrap 5", "nginx", "Ubuntu Linux"] },
+      { "name": "CS Fundamentals", "items": ["Data Structures and Algorithms", "Operating Systems", "DBMS", "OOP"] }
+    ]
+  },
+
+  "achievements": {
+    "heading": "Achievements & Certifications",
+    "achievementsHeading": "Achievements",
+    "items": [
+      "National-level gold medalist in martial arts and black belt holder",
+      "First place in the Banaras Hindu University swimming competition",
+      "Top 20 of 200+ teams at the Manipal University Jaipur Ideathon; Pre-Incubation Letter for the IoT project",
+      "6-Star HackerRank (Problem Solving)"
+    ],
+    "certificationsHeading": "Certifications",
+    "certifications": [
+      "Machine Learning, IBM (March 2024)",
+      "Python, Arizona State University (March 2024)"
+    ]
+  },
+
+  "footer": {
+    "copyright": "© Sheshansh Maurya"
+  },
+
+  "notFound": {
+    "title": "Page not found",
+    "text": "That page does not exist.",
+    "back": "Back to the home page"
+  }
+}
